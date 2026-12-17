@@ -8,8 +8,6 @@ updates:
       default-days: 7
     commit-message:
       prefix: "chore"
-    assignees:
-      - "Thomas-Shephard"
   - package-ecosystem: "nuget"
     directory: "/"
     # Roslyn API versions are updated manually to preserve SDK compatibility.
@@ -25,8 +23,6 @@ updates:
       default-days: 7
     commit-message:
       prefix: "chore"
-    assignees:
-      - "Thomas-Shephard"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
@@ -35,5 +31,3 @@ updates:
       default-days: 7
     commit-message:
       prefix: "chore"
-    assignees:
-      - "Thomas-Shephard"
